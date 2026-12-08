@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "sheet.html",
+    "href": "sheet.html",
+    "title": "Exercise sheet 1",
+    "section": "",
+    "text": "Task 1. Differentiate \\(f(x) = x \\cdot e^x\\).\n\n\n\n\n\n\nNoteHint\n\n\n\n\n\nUse the product rule.\n\n\n\n\n\n\n\n\n\nTipSolution\n\n\n\n\n\n\\(f'(x) = e^x + x e^x = (1+x)\\,e^x\\)"
+  },
+  {
+    "objectID": "python.html",
+    "href": "python.html",
+    "title": "Python in the browser",
+    "section": "",
+    "text": "Your answers are saved only in this browser.Do not save on this device\nExport my answers\nDelete answers on this page\nDelete all your answers in this course\nChange h and run the cell again.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "plot.html",
+    "href": "plot.html",
+    "title": "Plots",
+    "section": "",
+    "text": "Your answers are saved only in this browser.Do not save on this device\nExport my answers\nDelete answers on this page\nDelete all your answers in this course\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CTM 2026",
+    "section": "",
+    "text": "A small Quarto website project: one _quarto.yml, several pages."
+  },
+  {
+    "objectID": "exercise.html",
+    "href": "exercise.html",
+    "title": "Checked exercise",
+    "section": "",
+    "text": "Your answers are saved only in this browser.Do not save on this device\nExport my answers\nDelete answers on this page\nDelete all your answers in this course\n\nDifferentiate \\(f(x) = \\ln(x^2+1)\\).\n\n\\(f'(x) =\\) \n\n\n  ✓ Check\n  ⓘ Input help\n  \n    💬 Feedback\n    ⚙"
+  },
+  {
+    "objectID": "matrix.html",
+    "href": "matrix.html",
+    "title": "Matrices",
+    "section": "",
+    "text": "Your answers are saved only in this browser.Do not save on this device\nExport my answers\nDelete answers on this page\nDelete all your answers in this course\n\nCompute \\(\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&0\\\\3&1\\end{pmatrix}\\).\n\n\n\n\n  ✓ Check\n  ⓘ Input help\n  \n    💬 Feedback\n    ⚙"
+  },
+  {
+    "objectID": "pyexercise.html",
+    "href": "pyexercise.html",
+    "title": "Programming exercise",
+    "section": "",
+    "text": "Saving is off for this page.Export my answers\n\n  \n    Please enable JavaScript to load the interactive exercise."
+  },
+  {
+    "objectID": "quiz.html",
+    "href": "quiz.html",
+    "title": "Quick quiz",
+    "section": "",
+    "text": "# What is the derivative of x²?\n\n1. [x] 2x\n1. [ ] x\n1. [ ] x³/3\n\n# Which are rules of differentiation?\n\n- [x] Chain rule\n- [x] Product rule\n- [ ] Rule of three"
+  }
+]
