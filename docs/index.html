@@ -1368,8 +1368,13 @@ Noah Wolfs-Gäer · Ruhr University Bochum
 <span id="cb6-8"><a href aria-label="8"></a>For $f(x) = x^2$ we have $f&#39;(x) = 2x$.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div><div class="column" style="width:45%;">
-<p>In the terminal:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href aria-label="1"></a><span class="ex">quarto</span> preview hello.qmd</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Create the file from the terminal:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href aria-label="1"></a><span class="ex">notepad</span> hello.qmd</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div style="font-size: 0.6em;">
+<p>macOS: <code>touch hello.qmd; open -e hello.qmd</code> · Linux: <code>nano hello.qmd</code></p>
+</div>
+<p>Save it, then:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href aria-label="1"></a><span class="ex">quarto</span> preview hello.qmd</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li>opens the page in your browser</li>
 <li><strong>save the file → the page updates</strong></li>
@@ -1380,10 +1385,10 @@ Noah Wolfs-Gäer · Ruhr University Bochum
 <section id="it-does-not-have-to-be-html" class="slide level2">
 <h2>It does not have to be HTML</h2>
 <p>Same file, other outputs:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href aria-label="1"></a><span class="ex">quarto</span> render hello.qmd <span class="at">--to</span> html</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href aria-label="1"></a><span class="ex">quarto</span> render hello.qmd <span class="at">--to</span> typst      <span class="co"># PDF, no LaTeX needed</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href aria-label="1"></a><span class="ex">quarto</span> render hello.qmd <span class="at">--to</span> pdf        <span class="co"># PDF via LaTeX</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb11-1"><a href aria-label="1"></a><span class="ex">quarto</span> render hello.qmd <span class="at">--to</span> docx       <span class="co"># Word</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href aria-label="1"></a><span class="ex">quarto</span> render hello.qmd <span class="at">--to</span> html</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href aria-label="1"></a><span class="ex">quarto</span> render hello.qmd <span class="at">--to</span> typst      <span class="co"># PDF, no LaTeX needed</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb11-1"><a href aria-label="1"></a><span class="ex">quarto</span> render hello.qmd <span class="at">--to</span> pdf        <span class="co"># PDF via LaTeX</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb12-1"><a href aria-label="1"></a><span class="ex">quarto</span> render hello.qmd <span class="at">--to</span> docx       <span class="co"># Word</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="note">
 <p>Slides work too (<code>revealjs</code>): these slides are a Quarto file.<br>
 The interactive parts need HTML.</p>
@@ -1391,11 +1396,11 @@ The interactive parts need HTML.</p>
 </section>
 <section id="create-the-project" class="slide level2">
 <h2>Create the project</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb12-1"><a href aria-label="1"></a><span class="ex">quarto</span> create project website ctm2026</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb13-1"><a href aria-label="1"></a><span class="bu">cd</span> ctm2026</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb14-1"><a href aria-label="1"></a><span class="ex">quarto</span> add https://erasmus-ctm.github.io/ctm-assessment/ctm-assessment.zip</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb15-1"><a href aria-label="1"></a><span class="ex">quarto</span> add parmsam/quarto-quizdown</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb16-1"><a href aria-label="1"></a><span class="ex">quarto</span> preview</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb13-1"><a href aria-label="1"></a><span class="ex">quarto</span> create project website ctm2026</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb14-1"><a href aria-label="1"></a><span class="bu">cd</span> ctm2026</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb15-1"><a href aria-label="1"></a><span class="ex">quarto</span> add https://erasmus-ctm.github.io/ctm-assessment/ctm-assessment.zip</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb16-1"><a href aria-label="1"></a><span class="ex">quarto</span> add parmsam/quarto-quizdown</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb17-1"><a href aria-label="1"></a><span class="ex">quarto</span> preview</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="note">
 <p>On macOS and Linux use <code>ctm-assessment.tar.gz</code>.</p>
 </div>
@@ -1404,13 +1409,13 @@ The interactive parts need HTML.</p>
 <h2>What is in the folder now?</h2>
 <div class="columns">
 <div class="column" style="width:42%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb17-1"><a href aria-label="1"></a>ctm2026/</span>
-<span id="cb17-2"><a href aria-label="2"></a>├── _quarto.yml</span>
-<span id="cb17-3"><a href aria-label="3"></a>├── index.qmd</span>
-<span id="cb17-4"><a href aria-label="4"></a>├── about.qmd</span>
-<span id="cb17-5"><a href aria-label="5"></a>├── styles.css</span>
-<span id="cb17-6"><a href aria-label="6"></a>└── _extensions/</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb18-1"><a href aria-label="1"></a><span class="ex">quarto</span> list extensions</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb18-1"><a href aria-label="1"></a>ctm2026/</span>
+<span id="cb18-2"><a href aria-label="2"></a>├── _quarto.yml</span>
+<span id="cb18-3"><a href aria-label="3"></a>├── index.qmd</span>
+<span id="cb18-4"><a href aria-label="4"></a>├── about.qmd</span>
+<span id="cb18-5"><a href aria-label="5"></a>├── styles.css</span>
+<span id="cb18-6"><a href aria-label="6"></a>└── _extensions/</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb19-1"><a href aria-label="1"></a><span class="ex">quarto</span> list extensions</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div><div class="column" style="width:58%;">
 <table class="caption-top">
 <colgroup>
@@ -1461,19 +1466,19 @@ The interactive parts need HTML.</p>
 <div class="code-with-filename-file">
 <pre><strong>_quarto.yml</strong></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19" data-filename="_quarto.yml"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb19-1"><a href aria-label="1"></a><span class="fu">project</span><span class="kw">:</span></span>
-<span id="cb19-2"><a href aria-label="2"></a><span class="at">  </span><span class="fu">type</span><span class="kw">:</span><span class="at"> website</span></span>
-<span id="cb19-3"><a href aria-label="3"></a></span>
-<span id="cb19-4"><a href aria-label="4"></a><span class="fu">website</span><span class="kw">:</span></span>
-<span id="cb19-5"><a href aria-label="5"></a><span class="at">  </span><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;CTM 2026&quot;</span></span>
-<span id="cb19-6"><a href aria-label="6"></a><span class="at">  </span><span class="fu">navbar</span><span class="kw">:</span></span>
-<span id="cb19-7"><a href aria-label="7"></a><span class="at">    </span><span class="fu">left</span><span class="kw">:</span></span>
-<span id="cb19-8"><a href aria-label="8"></a><span class="at">      </span><span class="kw">-</span><span class="at"> index.qmd</span></span>
-<span id="cb19-9"><a href aria-label="9"></a><span class="at">      </span><span class="kw">-</span><span class="at"> python.qmd</span></span>
-<span id="cb19-10"><a href aria-label="10"></a></span>
-<span id="cb19-11"><a href aria-label="11"></a><span class="fu">format</span><span class="kw">:</span></span>
-<span id="cb19-12"><a href aria-label="12"></a><span class="at">  </span><span class="fu">html</span><span class="kw">:</span></span>
-<span id="cb19-13"><a href aria-label="13"></a><span class="at">    </span><span class="fu">theme</span><span class="kw">:</span><span class="at"> cosmo</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20" data-filename="_quarto.yml"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb20-1"><a href aria-label="1"></a><span class="fu">project</span><span class="kw">:</span></span>
+<span id="cb20-2"><a href aria-label="2"></a><span class="at">  </span><span class="fu">type</span><span class="kw">:</span><span class="at"> website</span></span>
+<span id="cb20-3"><a href aria-label="3"></a></span>
+<span id="cb20-4"><a href aria-label="4"></a><span class="fu">website</span><span class="kw">:</span></span>
+<span id="cb20-5"><a href aria-label="5"></a><span class="at">  </span><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;CTM 2026&quot;</span></span>
+<span id="cb20-6"><a href aria-label="6"></a><span class="at">  </span><span class="fu">navbar</span><span class="kw">:</span></span>
+<span id="cb20-7"><a href aria-label="7"></a><span class="at">    </span><span class="fu">left</span><span class="kw">:</span></span>
+<span id="cb20-8"><a href aria-label="8"></a><span class="at">      </span><span class="kw">-</span><span class="at"> index.qmd</span></span>
+<span id="cb20-9"><a href aria-label="9"></a><span class="at">      </span><span class="kw">-</span><span class="at"> python.qmd</span></span>
+<span id="cb20-10"><a href aria-label="10"></a></span>
+<span id="cb20-11"><a href aria-label="11"></a><span class="fu">format</span><span class="kw">:</span></span>
+<span id="cb20-12"><a href aria-label="12"></a><span class="at">  </span><span class="fu">html</span><span class="kw">:</span></span>
+<span id="cb20-13"><a href aria-label="13"></a><span class="at">    </span><span class="fu">theme</span><span class="kw">:</span><span class="at"> cosmo</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div><div class="column" style="width:55%;">
 <table class="caption-top">
@@ -1511,12 +1516,12 @@ The interactive parts need HTML.</p>
 <div class="code-with-filename-file">
 <pre><strong>python.qmd</strong></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20" data-filename="python.qmd"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb20-1"><a href aria-label="1"></a><span class="pp">---</span></span>
-<span id="cb20-2"><a href aria-label="2"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;Python in the browser&quot;</span></span>
-<span id="cb20-3"><a href aria-label="3"></a><span class="fu">engine</span><span class="kw">:</span><span class="at"> markdown</span></span>
-<span id="cb20-4"><a href aria-label="4"></a><span class="fu">filters</span><span class="kw">:</span></span>
-<span id="cb20-5"><a href aria-label="5"></a><span class="at">  </span><span class="kw">-</span><span class="at"> ctm-assessment</span></span>
-<span id="cb20-6"><a href aria-label="6"></a><span class="pp">---</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21" data-filename="python.qmd"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb21-1"><a href aria-label="1"></a><span class="pp">---</span></span>
+<span id="cb21-2"><a href aria-label="2"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;Python in the browser&quot;</span></span>
+<span id="cb21-3"><a href aria-label="3"></a><span class="fu">engine</span><span class="kw">:</span><span class="at"> markdown</span></span>
+<span id="cb21-4"><a href aria-label="4"></a><span class="fu">filters</span><span class="kw">:</span></span>
+<span id="cb21-5"><a href aria-label="5"></a><span class="at">  </span><span class="kw">-</span><span class="at"> ctm-assessment</span></span>
+<span id="cb21-6"><a href aria-label="6"></a><span class="pp">---</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="note">
 <p>Add the page to <code>_quarto.yml</code>, and it shows up in the navigation.</p>
@@ -1526,15 +1531,15 @@ The interactive parts need HTML.</p>
 <h2>An exercise sheet without any extension</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb21-1"><a href aria-label="1"></a>::: {.callout-note collapse=&quot;true&quot;}</span>
-<span id="cb21-2"><a href aria-label="2"></a><span class="fu">## Hint</span></span>
-<span id="cb21-3"><a href aria-label="3"></a>Use the product rule.</span>
-<span id="cb21-4"><a href aria-label="4"></a>:::</span>
-<span id="cb21-5"><a href aria-label="5"></a></span>
-<span id="cb21-6"><a href aria-label="6"></a>::: {.callout-tip collapse=&quot;true&quot;}</span>
-<span id="cb21-7"><a href aria-label="7"></a><span class="fu">## Solution</span></span>
-<span id="cb21-8"><a href aria-label="8"></a>$f&#39;(x) = (1+x)\,e^x$</span>
-<span id="cb21-9"><a href aria-label="9"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb22-1"><a href aria-label="1"></a>::: {.callout-note collapse=&quot;true&quot;}</span>
+<span id="cb22-2"><a href aria-label="2"></a><span class="fu">## Hint</span></span>
+<span id="cb22-3"><a href aria-label="3"></a>Use the product rule.</span>
+<span id="cb22-4"><a href aria-label="4"></a>:::</span>
+<span id="cb22-5"><a href aria-label="5"></a></span>
+<span id="cb22-6"><a href aria-label="6"></a>::: {.callout-tip collapse=&quot;true&quot;}</span>
+<span id="cb22-7"><a href aria-label="7"></a><span class="fu">## Solution</span></span>
+<span id="cb22-8"><a href aria-label="8"></a>$f&#39;(x) = (1+x)\,e^x$</span>
+<span id="cb22-9"><a href aria-label="9"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Plain Quarto. Students open hints when they need them.</p>
 </div><div class="column" style="width:55%;">
 <iframe class="live" data-external="1" data-src="demo/sheet.html">
@@ -1545,13 +1550,13 @@ The interactive parts need HTML.</p>
 <h2>Python in the browser</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb22-1"><a href aria-label="1"></a><span class="in">```{pyodide-python}</span></span>
-<span id="cb22-2"><a href aria-label="2"></a><span class="kw">def</span> f(x):</span>
-<span id="cb22-3"><a href aria-label="3"></a>    <span class="cf">return</span> x<span class="op">**</span><span class="dv">2</span></span>
-<span id="cb22-4"><a href aria-label="4"></a></span>
-<span id="cb22-5"><a href aria-label="5"></a>h <span class="op">=</span> <span class="fl">0.1</span></span>
-<span id="cb22-6"><a href aria-label="6"></a><span class="bu">print</span>((f(<span class="dv">1</span> <span class="op">+</span> h) <span class="op">-</span> f(<span class="dv">1</span>)) <span class="op">/</span> h)</span>
-<span id="cb22-7"><a href aria-label="7"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb23-1"><a href aria-label="1"></a><span class="in">```{pyodide-python}</span></span>
+<span id="cb23-2"><a href aria-label="2"></a><span class="kw">def</span> f(x):</span>
+<span id="cb23-3"><a href aria-label="3"></a>    <span class="cf">return</span> x<span class="op">**</span><span class="dv">2</span></span>
+<span id="cb23-4"><a href aria-label="4"></a></span>
+<span id="cb23-5"><a href aria-label="5"></a>h <span class="op">=</span> <span class="fl">0.1</span></span>
+<span id="cb23-6"><a href aria-label="6"></a><span class="bu">print</span>((f(<span class="dv">1</span> <span class="op">+</span> h) <span class="op">-</span> f(<span class="dv">1</span>)) <span class="op">/</span> h)</span>
+<span id="cb23-7"><a href aria-label="7"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Students change and run code. Nothing to install.</p>
 </div><div class="column" style="width:55%;">
 <iframe class="live" data-external="1" data-src="demo/python.html">
@@ -1562,15 +1567,15 @@ The interactive parts need HTML.</p>
 <h2>Plots</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb23-1"><a href aria-label="1"></a><span class="in">```{pyodide-python}</span></span>
-<span id="cb23-2"><a href aria-label="2"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb23-3"><a href aria-label="3"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
-<span id="cb23-4"><a href aria-label="4"></a></span>
-<span id="cb23-5"><a href aria-label="5"></a>x <span class="op">=</span> np.linspace(<span class="op">-</span><span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">200</span>)</span>
-<span id="cb23-6"><a href aria-label="6"></a>a <span class="op">=</span> <span class="dv">2</span></span>
-<span id="cb23-7"><a href aria-label="7"></a>plt.plot(x, np.sin(a <span class="op">*</span> x))</span>
-<span id="cb23-8"><a href aria-label="8"></a>plt.show()</span>
-<span id="cb23-9"><a href aria-label="9"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb24-1"><a href aria-label="1"></a><span class="in">```{pyodide-python}</span></span>
+<span id="cb24-2"><a href aria-label="2"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb24-3"><a href aria-label="3"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb24-4"><a href aria-label="4"></a></span>
+<span id="cb24-5"><a href aria-label="5"></a>x <span class="op">=</span> np.linspace(<span class="op">-</span><span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">200</span>)</span>
+<span id="cb24-6"><a href aria-label="6"></a>a <span class="op">=</span> <span class="dv">2</span></span>
+<span id="cb24-7"><a href aria-label="7"></a>plt.plot(x, np.sin(a <span class="op">*</span> x))</span>
+<span id="cb24-8"><a href aria-label="8"></a>plt.show()</span>
+<span id="cb24-9"><a href aria-label="9"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Change <code>a</code> and run again.</p>
 </div><div class="column" style="width:55%;">
 <iframe class="live" data-external="1" data-src="demo/plot.html">
@@ -1581,16 +1586,16 @@ The interactive parts need HTML.</p>
 <h2>A programming task with tests</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb24-1"><a href aria-label="1"></a><span class="in">```{py-exercise}</span></span>
-<span id="cb24-2"><a href aria-label="2"></a><span class="kw">def</span> square(x):</span>
-<span id="cb24-3"><a href aria-label="3"></a>    <span class="co">&quot;&quot;&quot;Return x squared.&quot;&quot;&quot;</span></span>
-<span id="cb24-4"><a href aria-label="4"></a>    <span class="co"># Your solution here</span></span>
-<span id="cb24-5"><a href aria-label="5"></a>    <span class="cf">pass</span></span>
-<span id="cb24-6"><a href aria-label="6"></a></span>
-<span id="cb24-7"><a href aria-label="7"></a><span class="co">## TESTS ##</span></span>
-<span id="cb24-8"><a href aria-label="8"></a><span class="cf">assert</span> square(<span class="dv">3</span>) <span class="op">==</span> <span class="dv">9</span></span>
-<span id="cb24-9"><a href aria-label="9"></a><span class="cf">assert</span> square(<span class="op">-</span><span class="dv">2</span>) <span class="op">==</span> <span class="dv">4</span></span>
-<span id="cb24-10"><a href aria-label="10"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb25-1"><a href aria-label="1"></a><span class="in">```{py-exercise}</span></span>
+<span id="cb25-2"><a href aria-label="2"></a><span class="kw">def</span> square(x):</span>
+<span id="cb25-3"><a href aria-label="3"></a>    <span class="co">&quot;&quot;&quot;Return x squared.&quot;&quot;&quot;</span></span>
+<span id="cb25-4"><a href aria-label="4"></a>    <span class="co"># Your solution here</span></span>
+<span id="cb25-5"><a href aria-label="5"></a>    <span class="cf">pass</span></span>
+<span id="cb25-6"><a href aria-label="6"></a></span>
+<span id="cb25-7"><a href aria-label="7"></a><span class="co">## TESTS ##</span></span>
+<span id="cb25-8"><a href aria-label="8"></a><span class="cf">assert</span> square(<span class="dv">3</span>) <span class="op">==</span> <span class="dv">9</span></span>
+<span id="cb25-9"><a href aria-label="9"></a><span class="cf">assert</span> square(<span class="op">-</span><span class="dv">2</span>) <span class="op">==</span> <span class="dv">4</span></span>
+<span id="cb25-10"><a href aria-label="10"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Everything below <code>## TESTS ##</code> is hidden from students.</p>
 </div><div class="column" style="width:55%;">
 <iframe class="live" data-external="1" data-src="demo/pyexercise.html">
@@ -1601,13 +1606,13 @@ The interactive parts need HTML.</p>
 <h2>A checked maths exercise</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb25-1"><a href aria-label="1"></a><span class="in">```{math-exercise}</span></span>
-<span id="cb25-2"><a href aria-label="2"></a><span class="in">#| label: chain-rule</span></span>
-<span id="cb25-3"><a href aria-label="3"></a><span class="in">#| vars: x</span></span>
-<span id="cb25-4"><a href aria-label="4"></a><span class="in">Differentiate $f(x) = \ln(x^2+1)$.</span></span>
-<span id="cb25-5"><a href aria-label="5"></a></span>
-<span id="cb25-6"><a href aria-label="6"></a><span class="in">$f&#39;(x) =$ __[2*x/(x^2+1)]</span></span>
-<span id="cb25-7"><a href aria-label="7"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb26-1"><a href aria-label="1"></a><span class="in">```{math-exercise}</span></span>
+<span id="cb26-2"><a href aria-label="2"></a><span class="in">#| label: chain-rule</span></span>
+<span id="cb26-3"><a href aria-label="3"></a><span class="in">#| vars: x</span></span>
+<span id="cb26-4"><a href aria-label="4"></a><span class="in">Differentiate $f(x) = \ln(x^2+1)$.</span></span>
+<span id="cb26-5"><a href aria-label="5"></a></span>
+<span id="cb26-6"><a href aria-label="6"></a><span class="in">$f&#39;(x) =$ __[2*x/(x^2+1)]</span></span>
+<span id="cb26-7"><a href aria-label="7"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Equivalent forms are accepted.<br>
 <strong>Feedback</strong> copies a prompt for any chatbot: no server needed.</p>
 </div><div class="column" style="width:55%;">
@@ -1619,12 +1624,12 @@ The interactive parts need HTML.</p>
 <h2>Matrices as answers</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb26-1"><a href aria-label="1"></a><span class="in">```{math-exercise}</span></span>
-<span id="cb26-2"><a href aria-label="2"></a><span class="in">#| label: matrix-product</span></span>
-<span id="cb26-3"><a href aria-label="3"></a><span class="in">Compute the product ...</span></span>
-<span id="cb26-4"><a href aria-label="4"></a></span>
-<span id="cb26-5"><a href aria-label="5"></a><span class="in">mat[7,2;3,1]</span></span>
-<span id="cb26-6"><a href aria-label="6"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb27-1"><a href aria-label="1"></a><span class="in">```{math-exercise}</span></span>
+<span id="cb27-2"><a href aria-label="2"></a><span class="in">#| label: matrix-product</span></span>
+<span id="cb27-3"><a href aria-label="3"></a><span class="in">Compute the product ...</span></span>
+<span id="cb27-4"><a href aria-label="4"></a></span>
+<span id="cb27-5"><a href aria-label="5"></a><span class="in">mat[7,2;3,1]</span></span>
+<span id="cb27-6"><a href aria-label="6"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>One input field per entry. <code>vec[a,b]</code> gives a vector.</p>
 </div><div class="column" style="width:55%;">
 <iframe class="live" data-external="1" data-src="demo/matrix.html">
@@ -1635,16 +1640,16 @@ The interactive parts need HTML.</p>
 <h2>A figure you can drag</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb27-1"><a href aria-label="1"></a><span class="in">```jsxgraph</span></span>
-<span id="cb27-2"><a href aria-label="2"></a><span class="kw">var</span> board <span class="op">=</span> JXG<span class="op">.</span><span class="at">JSXGraph</span><span class="op">.</span><span class="fu">initBoard</span>(</span>
-<span id="cb27-3"><a href aria-label="3"></a>  BOARDID<span class="op">,</span> {<span class="dt">boundingbox</span><span class="op">:</span> [<span class="op">-</span><span class="dv">4</span><span class="op">,</span><span class="dv">8</span><span class="op">,</span><span class="dv">4</span><span class="op">,-</span><span class="dv">3</span>]<span class="op">,</span></span>
-<span id="cb27-4"><a href aria-label="4"></a>            <span class="dt">axis</span><span class="op">:</span> <span class="kw">true</span>})<span class="op">;</span></span>
-<span id="cb27-5"><a href aria-label="5"></a><span class="kw">var</span> f <span class="op">=</span> board<span class="op">.</span><span class="fu">create</span>(</span>
-<span id="cb27-6"><a href aria-label="6"></a>  <span class="st">&#39;functiongraph&#39;</span><span class="op">,</span> [x <span class="kw">=&gt;</span> x<span class="op">*</span>x])<span class="op">;</span></span>
-<span id="cb27-7"><a href aria-label="7"></a><span class="kw">var</span> p <span class="op">=</span> board<span class="op">.</span><span class="fu">create</span>(</span>
-<span id="cb27-8"><a href aria-label="8"></a>  <span class="st">&#39;glider&#39;</span><span class="op">,</span> [<span class="dv">1</span><span class="op">,</span> <span class="dv">1</span><span class="op">,</span> f])<span class="op">;</span></span>
-<span id="cb27-9"><a href aria-label="9"></a>board<span class="op">.</span><span class="fu">create</span>(<span class="st">&#39;tangent&#39;</span><span class="op">,</span> [p])<span class="op">;</span></span>
-<span id="cb27-10"><a href aria-label="10"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb28-1"><a href aria-label="1"></a><span class="in">```jsxgraph</span></span>
+<span id="cb28-2"><a href aria-label="2"></a><span class="kw">var</span> board <span class="op">=</span> JXG<span class="op">.</span><span class="at">JSXGraph</span><span class="op">.</span><span class="fu">initBoard</span>(</span>
+<span id="cb28-3"><a href aria-label="3"></a>  BOARDID<span class="op">,</span> {<span class="dt">boundingbox</span><span class="op">:</span> [<span class="op">-</span><span class="dv">4</span><span class="op">,</span><span class="dv">8</span><span class="op">,</span><span class="dv">4</span><span class="op">,-</span><span class="dv">3</span>]<span class="op">,</span></span>
+<span id="cb28-4"><a href aria-label="4"></a>            <span class="dt">axis</span><span class="op">:</span> <span class="kw">true</span>})<span class="op">;</span></span>
+<span id="cb28-5"><a href aria-label="5"></a><span class="kw">var</span> f <span class="op">=</span> board<span class="op">.</span><span class="fu">create</span>(</span>
+<span id="cb28-6"><a href aria-label="6"></a>  <span class="st">&#39;functiongraph&#39;</span><span class="op">,</span> [x <span class="kw">=&gt;</span> x<span class="op">*</span>x])<span class="op">;</span></span>
+<span id="cb28-7"><a href aria-label="7"></a><span class="kw">var</span> p <span class="op">=</span> board<span class="op">.</span><span class="fu">create</span>(</span>
+<span id="cb28-8"><a href aria-label="8"></a>  <span class="st">&#39;glider&#39;</span><span class="op">,</span> [<span class="dv">1</span><span class="op">,</span> <span class="dv">1</span><span class="op">,</span> f])<span class="op">;</span></span>
+<span id="cb28-9"><a href aria-label="9"></a>board<span class="op">.</span><span class="fu">create</span>(<span class="st">&#39;tangent&#39;</span><span class="op">,</span> [p])<span class="op">;</span></span>
+<span id="cb28-10"><a href aria-label="10"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div><div class="column" style="width:55%;">
 <iframe class="live" data-external="1" data-src="demo/graph.html">
 </iframe>
@@ -1654,13 +1659,13 @@ The interactive parts need HTML.</p>
 <h2>A quiz</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb28-1"><a href aria-label="1"></a><span class="in">```{quizdown}</span></span>
-<span id="cb28-2"><a href aria-label="2"></a><span class="in"># What is the derivative of x²?</span></span>
-<span id="cb28-3"><a href aria-label="3"></a></span>
-<span id="cb28-4"><a href aria-label="4"></a><span class="in">1. [x] 2x</span></span>
-<span id="cb28-5"><a href aria-label="5"></a><span class="in">1. [ ] x</span></span>
-<span id="cb28-6"><a href aria-label="6"></a><span class="in">1. [ ] x³/3</span></span>
-<span id="cb28-7"><a href aria-label="7"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb29"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb29-1"><a href aria-label="1"></a><span class="in">```{quizdown}</span></span>
+<span id="cb29-2"><a href aria-label="2"></a><span class="in"># What is the derivative of x²?</span></span>
+<span id="cb29-3"><a href aria-label="3"></a></span>
+<span id="cb29-4"><a href aria-label="4"></a><span class="in">1. [x] 2x</span></span>
+<span id="cb29-5"><a href aria-label="5"></a><span class="in">1. [ ] x</span></span>
+<span id="cb29-6"><a href aria-label="6"></a><span class="in">1. [ ] x³/3</span></span>
+<span id="cb29-7"><a href aria-label="7"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Header: <code>filters: [parmsam/quizdown]</code></p>
 </div><div class="column" style="width:55%;">
 <iframe class="live" data-external="1" data-src="demo/quiz.html">
@@ -1669,8 +1674,8 @@ The interactive parts need HTML.</p>
 </section>
 <section id="put-it-online" class="slide level2">
 <h2>Put it online</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb29"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb29-1"><a href aria-label="1"></a><span class="ex">quarto</span> publish gh-pages      <span class="co"># GitHub Pages, needs a GitHub repository</span></span>
-<span id="cb29-2"><a href aria-label="2"></a><span class="ex">quarto</span> publish netlify       <span class="co"># Netlify</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb30"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb30-1"><a href aria-label="1"></a><span class="ex">quarto</span> publish gh-pages      <span class="co"># GitHub Pages, needs a GitHub repository</span></span>
+<span id="cb30-2"><a href aria-label="2"></a><span class="ex">quarto</span> publish netlify       <span class="co"># Netlify</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Or run <code>quarto render</code> and copy the output folder to any web server.</p>
 <div class="note">
 <p>It is a static website: Python and checking run in the student’s browser. Some libraries are loaded from the internet.</p>
